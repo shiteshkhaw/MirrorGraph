@@ -1,0 +1,20 @@
+[
+  {
+    "id": "s1-01",
+    "stage": 1,
+    "skill": "Cognitive biases",
+    "trap": "You make one small mistake during a meeting and spend the rest of the day assuming everyone now thinks you are incompetent. Even when two colleagues compliment your work later, your brain brushes it off as politeness while replaying that single awkward moment on a loop.",
+    "insight": "Your brain favors fast mental shortcuts over careful audits. When an idea feels vivid or emotionally charged, it feels truer and bigger than the actual evidence supports — that is a cognitive bias shaping your conclusion before you finish checking the facts.",
+    "challenge": "In under two minutes, write down one harsh conclusion you reached today and list one concrete fact that does not fit it. You do not need to erase the thought — just put the counter-fact next to it.",
+    "framework": "Kahneman and Tversky's heuristics and biases research"
+  },
+  {
+    "id": "s1-02",
+    "stage": 1,
+    "skill": "Social conditioning",
+    "trap": "Someone asks for a quick favor you really do not have time for, and the word 'sure' leaves your mouth before you even check your calendar. Later you feel annoyed, wondering why saying no felt harder than rearranging your whole evening.",
+    "insight": "From early on, we absorb unspoken rules about what keeps us liked, polite, and accepted. Social conditioning turns those rules into automatic scripts, so your default response protects belonging first and asks what you actually want second.",
+    "challenge": "In under two minutes, pick one small automatic 'yes' you gave this week. Write the one calm sentence you would use next time to pause before answering — for example, 'Let me check my schedule and get back to you.'",
+    "framework": "to verify"
+  }
+]
