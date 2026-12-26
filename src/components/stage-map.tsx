@@ -67,7 +67,7 @@ export function StageMap({
                 )}
 
                 <span className="text-sm text-muted">
-                  {stageLessons.length} / {stageMeta.totalSkills} skills
+                  {stageLessons.length} of {stageMeta.totalSkills} skills have lessons
                 </span>
               </div>
 

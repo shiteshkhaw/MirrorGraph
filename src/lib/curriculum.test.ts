@@ -12,30 +12,42 @@ import {
 describe("curriculum", () => {
   it("passes zod schema validation with unique canonical IDs", () => {
     const parsed = CurriculumSchema.parse(lessons);
-    expect(parsed).toHaveLength(2);
+    expect(parsed).toHaveLength(12);
     for (const lesson of parsed) {
       expect(lesson.id).toMatch(LESSON_ID_REGEX);
     }
   });
 
-  it("contains s1-01 Cognitive biases and s1-02 Social conditioning with agreed frameworks", () => {
+  it("contains all 12 Stage 1 Human Nature skills verbatim with agreed frameworks", () => {
+    const expectedSkills = [
+      "Cognitive biases",
+      "Social conditioning",
+      "Reward systems",
+      "Human motivation",
+      "Social comparison",
+      "Group behavior",
+      "Loss aversion",
+      "Reciprocity",
+      "Attachment",
+      "Status seeking",
+      "Fear of rejection",
+      "Self-interest",
+    ];
+    expect(getLessonsByStage(1).map((lesson) => lesson.skill)).toEqual(
+      expectedSkills
+    );
+
     const first = getLessonById("s1-01");
-    expect(first).toBeDefined();
-    expect(first?.stage).toBe(1);
-    expect(first?.skill).toBe("Cognitive biases");
     expect(first?.framework).toBe(
       "Kahneman and Tversky's heuristics and biases research"
     );
 
     const second = getLessonById("s1-02");
-    expect(second).toBeDefined();
-    expect(second?.stage).toBe(1);
-    expect(second?.skill).toBe("Social conditioning");
     expect(second?.framework).toBe("to verify");
   });
 
   it("filters lessons by stage and resolves stage metadata", () => {
-    expect(getLessonsByStage(1)).toHaveLength(2);
+    expect(getLessonsByStage(1)).toHaveLength(12);
     expect(getLessonsByStage(2)).toHaveLength(0);
     expect(getLessonById("s9-99")).toBeUndefined();
     expect(STAGES).toHaveLength(6);

@@ -9,7 +9,8 @@ describe("StageMap", () => {
 
     expect(screen.getByText("Human Nature")).toBeInTheDocument();
     expect(screen.getByText("Stage 1 · Unlocked")).toBeInTheDocument();
-    expect(screen.getByText("2 / 12 skills")).toBeInTheDocument();
+    expect(screen.getByText("12 of 12 skills have lessons")).toBeInTheDocument();
+    expect(screen.queryByText(/practiced/i)).not.toBeInTheDocument();
 
     const firstLink = screen.getByRole("link", {
       name: /s1-01.*Cognitive biases/i,

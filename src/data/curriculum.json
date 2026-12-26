@@ -16,5 +16,95 @@
     "insight": "From early on, we absorb unspoken rules about what keeps us liked, polite, and accepted. Social conditioning turns those rules into automatic scripts, so your default response protects belonging first and asks what you actually want second.",
     "challenge": "In under two minutes, pick one small automatic 'yes' you gave this week. Write the one calm sentence you would use next time to pause before answering — for example, 'Let me check my schedule and get back to you.'",
     "framework": "to verify"
+  },
+  {
+    "id": "s1-03",
+    "stage": 1,
+    "skill": "Reward systems",
+    "trap": "You open your phone for one message and twenty minutes later you are still refreshing a feed you do not enjoy. Even after closing it drained, your thumb reaches back at the next quiet moment.",
+    "insight": "Often, your brain's reward system responds strongly to chasing an uncertain payoff, not just enjoying what it gets. Small, unpredictable hits — like a new notification or quick win — can reinforce the urge to check again, even after the activity stops feeling worthwhile.",
+    "challenge": "In under two minutes, pick one app or habit you reach for on autopilot today. Before opening it next time, pause for ten seconds and ask: 'Am I looking for something real, or just a quick hit?'",
+    "framework": "Schultz on dopamine and prediction error"
+  },
+  {
+    "id": "s1-04",
+    "stage": 1,
+    "skill": "Human motivation",
+    "trap": "You swore you would work on a personal project this evening, yet you stall for an hour cleaning your desk and answering trivial emails. Oddly, the moment a friend asks for your help on something similar, your energy appears out of nowhere.",
+    "insight": "Motivation is rarely just about willpower. People push harder when a task feels chosen, doable, and connected to something or someone that matters — when one of those supports is missing, procrastination steps in as friction.",
+    "challenge": "In under two minutes, name one task you have been putting off and write which piece feels lowest right now: choice, clarity on the next step, or meaning. Shrink only the first step until it takes under five minutes.",
+    "framework": "Self-Determination Theory (Deci and Ryan)"
+  },
+  {
+    "id": "s1-05",
+    "stage": 1,
+    "skill": "Social comparison",
+    "trap": "You feel good about your week until you scroll past someone your age announcing a promotion, a side business, or a big trip. Suddenly your own progress feels smaller, even though nothing in your life actually changed.",
+    "insight": "We rarely measure ourselves in a vacuum — we look sideways to judge how we are doing. Social comparison usually pits your messy behind-the-scenes reality against someone else's edited highlight, turning a useful reference point into unfair self-criticism.",
+    "challenge": "In under two minutes, catch one comparison you made today and swap the scoreboard: write down one specific way you are further ahead than you were six months ago.",
+    "framework": "Social Comparison Theory (Leon Festinger)"
+  },
+  {
+    "id": "s1-06",
+    "stage": 1,
+    "skill": "Group behavior",
+    "trap": "In a group chat or meeting, everyone quickly agrees on a plan you privately think has a big flaw. You stay quiet because nobody else is objecting, and later everyone wonders why the problem wasn't caught earlier.",
+    "insight": "When people are in a group, agreement feels safe and standing out feels risky. Each person silently looks to the room to decide whether a concern is worth raising, so silence starts to look like consensus even when several people share the same doubt.",
+    "challenge": "In under two minutes, write one low-stakes question you could ask the next time a group moves too fast — such as 'What is one thing that could go wrong with this?' — so you have the phrasing ready.",
+    "framework": "Asch conformity experiments"
+  },
+  {
+    "id": "s1-07",
+    "stage": 1,
+    "skill": "Loss aversion",
+    "trap": "You keep holding onto a subscription, a stagnant project, or an expired plan mostly because you have already put money or time into it. The thought of walking away stings more than the quiet cost of staying stuck each week.",
+    "insight": "Losing something typically hurts more than gaining something of equal value feels good. That imbalance nudges us to defend past choices and avoid short-term losses, even when letting go would free up better options ahead.",
+    "challenge": "In under two minutes, name one thing you are keeping just to avoid feeling like you wasted effort. Ask yourself: 'If I were starting fresh today with zero history, would I choose this again?'",
+    "framework": "Prospect Theory (Kahneman and Tversky)"
+  },
+  {
+    "id": "s1-08",
+    "stage": 1,
+    "skill": "Reciprocity",
+    "trap": "An acquaintance offers you a small free sample, discount, or unasked-for favor, and suddenly you feel oddly guilty saying no to a much bigger ask later. You agree mostly to clear the invisible debt sitting in the back of your mind.",
+    "insight": "Humans carry a strong urge to return favors and keep social ledgers balanced. Reciprocity builds trust in healthy relationships, but it can also turn a tiny gift into quiet leverage when the ask coming back is much larger than what was given.",
+    "challenge": "In under two minutes, recall one recent favor that made you feel obligated to agree to something bigger. Write a single polite sentence that separates thanking someone from saying yes to their next request.",
+    "framework": "Gouldner 1960"
+  },
+  {
+    "id": "s1-09",
+    "stage": 1,
+    "skill": "Attachment",
+    "trap": "A close friend or partner replies shorter than usual to a text, and within minutes your chest tightens. You either fire off three follow-up messages to make sure things are okay, or pull back completely to protect yourself before they can drift away.",
+    "insight": "Past experiences with reliability can shape how safely we handle closeness and silence. When a bond feels uncertain, familiar protective urges may show up — like seeking reassurance quickly or pulling back early — even when the other person might simply be busy.",
+    "challenge": "In under two minutes, pause the next time a delayed or short reply triggers tension. Name which urge showed up first ('chase' or 'pull back'), take three slow breaths, and wait ten minutes before replying.",
+    "framework": "Attachment Theory (John Bowlby)"
+  },
+  {
+    "id": "s1-10",
+    "stage": 1,
+    "skill": "Status seeking",
+    "trap": "Mid-conversation you catch yourself steering the topic toward a name-drop, a busy schedule, or a subtle humble-brag just so the other person leaves impressed. Right afterward it feels hollow, like you were performing instead of talking.",
+    "insight": "Wanting respect and standing in a group is deeply human. Status seeking only becomes a trap when impressing others quietly takes over the moment, trading genuine curiosity and connection for a quick boost in how you think you look.",
+    "challenge": "In under two minutes, think of your next casual conversation and pick one genuine question about the other person's experience. Commit to asking it without slipping in a comparison story about yourself.",
+    "framework": "Anderson, Hildreth and Howland 2015"
+  },
+  {
+    "id": "s1-11",
+    "stage": 1,
+    "skill": "Fear of rejection",
+    "trap": "You rewrite a message, idea, or request four times, then leave it in your drafts. Staying silent avoids a possible 'no,' yet nothing moves forward either.",
+    "insight": "To a social brain, being turned down feels like a threat to belonging, not just a mismatch of timing or preference. Fear of rejection tries to keep you safe by pre-rejecting yourself before anyone else gets the chance.",
+    "challenge": "In under two minutes, find one tiny low-stakes ask you have been holding back — sending a quick draft, asking for clarity, or offering an idea — and write the shortest plain version without apologizing for asking.",
+    "framework": "Leary's sociometer theory"
+  },
+  {
+    "id": "s1-12",
+    "stage": 1,
+    "skill": "Self-interest",
+    "trap": "You listen to someone explain a decision and feel surprised when it ignores what seems obvious to you — or you notice yourself insisting a choice is 'purely for the team' while it conveniently protects your own time and comfort.",
+    "insight": "People often view trade-offs through their own stakes, pressures, and blind spots first. Noticing self-interest — both in others and in yourself — does not have to be cynical; it can simply make incentives easier to see so you can read situations more clearly and talk through them honestly.",
+    "challenge": "In under two minutes, pick one small disagreement you had recently. Write one sentence naming what you personally stood to gain or protect, and one sentence guessing what the other person stood to gain or protect.",
+    "framework": "to verify"
   }
 ]
