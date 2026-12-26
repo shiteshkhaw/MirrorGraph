@@ -40,8 +40,8 @@
   --muted-foreground: var(--color-muted);
   --accent: var(--color-surface);
   --accent-foreground: var(--color-text);
-  --border: var(--color-border);
-  --input: var(--color-border);
+  --border: #26262f;
+  --input: #26262f;
   --ring: var(--color-muted);
   --radius: var(--radius-card);
 }
@@ -60,7 +60,6 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
-  --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
 }
