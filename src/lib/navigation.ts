@@ -12,7 +12,7 @@ export interface NavItemConfig {
 }
 
 export const NAV_ITEMS: readonly NavItemConfig[] = [
-  { id: "today", label: "Today", href: "/" },
+  { id: "today", label: "Today", href: "/today" },
   { id: "path", label: "Path", href: "/path" },
   { id: "lesson", label: "Lesson", href: `/lesson/${DEFAULT_LESSON_ID}` },
   { id: "log", label: "Log", href: "/log" },
@@ -48,7 +48,7 @@ export function resolveLessonHref(
 export function isNavItemActive(id: NavItemId, pathname: string): boolean {
   switch (id) {
     case "today":
-      return pathname === "/";
+      return pathname === "/today" || pathname.startsWith("/today/");
     case "path":
       return pathname === "/path" || pathname.startsWith("/path/");
     case "lesson":

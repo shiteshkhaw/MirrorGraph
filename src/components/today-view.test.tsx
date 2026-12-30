@@ -52,14 +52,14 @@ describe("TodayView", () => {
     await user.click(caughtButton);
     expect(caughtButton).toHaveAttribute("aria-expanded", "true");
     expect(
-      screen.getByRole("region", { name: "Caught Myself placeholder" })
-    ).toHaveTextContent(/Nothing is saved or sent anywhere yet/i);
+      screen.getByRole("region", { name: "Caught Myself quick log" })
+    ).toHaveTextContent(/Nothing is sent until you click Save/i);
 
     const closeButton = screen.getByRole("button", { name: "Close" });
     expect(closeButton).toHaveClass("min-h-11");
     await user.click(closeButton);
     expect(
-      screen.queryByRole("region", { name: "Caught Myself placeholder" })
+      screen.queryByRole("region", { name: "Caught Myself quick log" })
     ).not.toBeInTheDocument();
 
     expect(document.body.textContent).not.toMatch(/streak|missed|guilt/i);

@@ -12,7 +12,7 @@ import {
 describe("curriculum", () => {
   it("passes zod schema validation with unique canonical IDs", () => {
     const parsed = CurriculumSchema.parse(lessons);
-    expect(parsed).toHaveLength(12);
+    expect(parsed).toHaveLength(24);
     for (const lesson of parsed) {
       expect(lesson.id).toMatch(LESSON_ID_REGEX);
     }
@@ -46,9 +46,30 @@ describe("curriculum", () => {
     expect(second?.framework).toBe("to verify");
   });
 
+  it("contains all 12 Stage 2 Destructive Habits skills verbatim", () => {
+    const expectedSkills = [
+      "Habit loops",
+      "Negative reinforcement",
+      "Present bias",
+      "Environmental cues",
+      "Cravings",
+      "Avoidance",
+      "Perfectionism",
+      "Instant gratification",
+      "Emotional eating",
+      "All-or-nothing thinking",
+      "Behavioral triggers",
+      "Relapse prevention",
+    ];
+    expect(getLessonsByStage(2).map((lesson) => lesson.skill)).toEqual(
+      expectedSkills
+    );
+  });
+
   it("filters lessons by stage and resolves stage metadata", () => {
     expect(getLessonsByStage(1)).toHaveLength(12);
-    expect(getLessonsByStage(2)).toHaveLength(0);
+    expect(getLessonsByStage(2)).toHaveLength(12);
+    expect(getLessonsByStage(3)).toHaveLength(0);
     expect(getLessonById("s9-99")).toBeUndefined();
     expect(STAGES).toHaveLength(6);
     expect(getStageMeta(1)?.accentVar).toBe("var(--color-stage-1)");

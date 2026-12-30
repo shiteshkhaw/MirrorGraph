@@ -27,5 +27,5 @@ Phase 1 is a private, installable web app (PWA) for the builder and 4 to 5 teste
 - Build 5-screen navigation shell (Today, Path, Lesson, Log, Circle) — mobile bottom tab bar + desktop left sidebar
 - Add Framer Motion transitions (deferred until after Step 1/2 foundation)
 - Supabase magic-link auth + Postgres schema with Row Level Security (user avatar → Settings & privacy)
-- `/api/coach` server-only OpenRouter route (`openrouter/free`), user-initiated only, PII redaction (unit-tested with Vitest), strict `zod` output validation, Mirror Coach bottom drawer (not a route)
+- `/api/coach` server-only Groq route (`GROQ_API_KEY` required; `GROQ_MODEL` optional, default `llama-3.3-70b-versatile`), user-initiated only, crisis check before model call, PII redaction (unit-tested with Vitest), strict `zod` output validation, Mirror Coach bottom drawer (not a route)
 - 1 Playwright E2E flow + PWA manifest/service worker

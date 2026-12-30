@@ -4,7 +4,7 @@
 - **Framework:** Next.js 16 (App Router, `cacheComponents: true`, `partialPrefetching: true`) + TypeScript + Tailwind CSS v4
 - **UI:** shadcn/ui (Radix primitives), Lucide icons; Framer Motion planned later (not installed yet)
 - **Auth & DB (upcoming):** Supabase (magic-link auth, Postgres with Row Level Security)
-- **AI (upcoming):** OpenRouter free tier (`openrouter/free`), server-only inside `/api/coach`
+- **AI:** Groq API (`GROQ_API_KEY` required; `GROQ_MODEL` optional, defaults to `llama-3.3-70b-versatile`), server-only inside `/api/coach`
 - **Validation & Testing:** `zod`, Vitest (+ Testing Library), Playwright (1 E2E flow later)
 - **Hosting:** Vercel Hobby (₹0 budget)
 
@@ -48,5 +48,5 @@ mirrorgraph/
 ## Security & Data Boundaries
 - **Curriculum is static only:** `src/data/curriculum.json` is never stored in Supabase.
 - **ID format:** Canonical lowercase hyphenated format everywhere (`s1-01` through `s6-12`).
-- **Secrets:** `OPENROUTER_API_KEY` and Supabase service role key must stay server-only (never in client bundles or `NEXT_PUBLIC_*`). `.env.local` is covered by `.env*` in `.gitignore`.
-- **AI calls (future):** User-initiated button click only, PII redacted before calling OpenRouter, every response validated with `zod`.
+- **Secrets:** `GROQ_API_KEY` (only required AI variable; `GROQ_MODEL` optional) and Supabase service role key must stay server-only (never in client bundles or `NEXT_PUBLIC_*`). `.env.local` is covered by `.env*` in `.gitignore`.
+- **AI calls:** User-initiated button click only, crisis check before model call, PII redacted before calling Groq, every response validated with `zod`.

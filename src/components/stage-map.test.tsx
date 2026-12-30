@@ -9,7 +9,7 @@ describe("StageMap", () => {
 
     expect(screen.getByText("Human Nature")).toBeInTheDocument();
     expect(screen.getByText("Stage 1 · Unlocked")).toBeInTheDocument();
-    expect(screen.getByText("12 of 12 skills have lessons")).toBeInTheDocument();
+    expect(screen.getAllByText("12 of 12 skills have lessons")).toHaveLength(2);
     expect(screen.queryByText(/practiced/i)).not.toBeInTheDocument();
 
     const firstLink = screen.getByRole("link", {

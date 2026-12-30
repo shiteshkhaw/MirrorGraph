@@ -106,5 +106,113 @@
     "insight": "People often view trade-offs through their own stakes, pressures, and blind spots first. Noticing self-interest — both in others and in yourself — does not have to be cynical; it can simply make incentives easier to see so you can read situations more clearly and talk through them honestly.",
     "challenge": "In under two minutes, pick one small disagreement you had recently. Write one sentence naming what you personally stood to gain or protect, and one sentence guessing what the other person stood to gain or protect.",
     "framework": "to verify"
+  },
+  {
+    "id": "s2-01",
+    "stage": 2,
+    "skill": "Habit loops",
+    "trap": "Every evening at 9 PM you walk straight to the kitchen even when you are not hungry. Before you notice what you wanted, the cabinet is already open.",
+    "insight": "Repeated habits often run as a tight cue, routine, and reward loop. Once a cue reliably triggers a routine, the brain compresses the sequence so it takes almost no conscious thought to execute.",
+    "challenge": "In under two minutes, pick one autopilot habit from yesterday and write its three pieces on one line: cue, routine, and short-term reward.",
+    "framework": "to verify"
+  },
+  {
+    "id": "s2-02",
+    "stage": 2,
+    "skill": "Negative reinforcement",
+    "trap": "You have an uncomfortable email waiting in your inbox, so you close the tab and scroll for ten minutes. The wave of relief feels great — and teaches your brain to dodge it even faster tomorrow.",
+    "insight": "A behavior gets stronger not only when it adds something pleasant, but also when it quickly removes discomfort. That instant relief trains the avoidance reflex even while the problem stays untouched.",
+    "challenge": "In under two minutes, name one task you dodged today for a burst of relief. Open just the blank draft or document without forcing yourself to finish it.",
+    "framework": "Operant conditioning (B.F. Skinner)"
+  },
+  {
+    "id": "s2-03",
+    "stage": 2,
+    "skill": "Present bias",
+    "trap": "At midnight you promise tomorrow-you will wake up early and start fresh. When morning actually arrives, pressing snooze feels far more real than the vague reward of a calmer week.",
+    "insight": "Humans tend to weigh immediate comfort heavily and discount future payoffs sharply. Present bias makes the person sitting on the couch right now vote louder than the person who deals with tomorrow's stress.",
+    "challenge": "In under two minutes, choose one tiny favor you can set up right now for tomorrow-you — like laying out clothes, writing your first task line, or placing a glass of water by the desk.",
+    "framework": "to verify"
+  },
+  {
+    "id": "s2-04",
+    "stage": 2,
+    "skill": "Environmental cues",
+    "trap": "You tell yourself you will focus for an hour, yet your phone sits face-up right beside your keyboard. Every time your eye glances down, your focus splits without a single deliberate choice.",
+    "insight": "Small visual and physical cues in your surroundings quietly steer behavior more reliably than motivation alone. Removing friction from good choices — and adding tiny friction to distracting ones — shifts autopilot gently.",
+    "challenge": "In under two minutes, make one physical tweak to the room you are in: move a distraction out of arm's reach or place one useful tool directly in front of you.",
+    "framework": "to verify"
+  },
+  {
+    "id": "s2-05",
+    "stage": 2,
+    "skill": "Cravings",
+    "trap": "A sudden urge hits to check social media, grab sugar, or buy something small online. It feels urgent, like it will keep growing until you finally give in.",
+    "insight": "Most cravings behave more like waves than permanent alarms — they rise, peak, and fade whether or not you act on them. Fighting an urge loudly often keeps attention glued to it, while calmly observing it lets it crest.",
+    "challenge": "In under two minutes, the next time an impulse pops up, set a ninety-second timer and notice where the urge sits in your body without acting or judging it.",
+    "framework": "to verify"
+  },
+  {
+    "id": "s2-06",
+    "stage": 2,
+    "skill": "Avoidance",
+    "trap": "A hard conversation or unfinished form sits at the bottom of your list for three weeks. You stay busy with easy errands so it feels like you are making progress while dodging the one thing that weighs on you.",
+    "insight": "Avoidance shrinks discomfort for the next five minutes while expanding uncertainty over the next five days. Productive-looking distractions keep the avoidance invisible until the deadline closes in.",
+    "challenge": "In under two minutes, write the smallest possible first physical action for one thing you have been avoiding — not solving it, just opening the door.",
+    "framework": "to verify"
+  },
+  {
+    "id": "s2-07",
+    "stage": 2,
+    "skill": "Perfectionism",
+    "trap": "You wait for the right mood, clean desk, and perfect outline before starting a project. By Sunday night nothing exists on the page, even though you care deeply about doing it well.",
+    "insight": "Perfectionism often masks fear of falling short behind high standards. When only an immaculate outcome feels acceptable, starting becomes emotionally expensive and rough drafts never get a chance to improve.",
+    "challenge": "In under two minutes, write a deliberately clunky three-sentence draft or outline for something you care about — give yourself permission for version zero to look messy.",
+    "framework": "to verify"
+  },
+  {
+    "id": "s2-08",
+    "stage": 2,
+    "skill": "Instant gratification",
+    "trap": "You sit down for a slow, meaningful task, hit two minutes of boredom, and immediately switch to something quick and entertaining. Each fast hit leaves the slow task feeling even duller by contrast.",
+    "insight": "Short feedback loops condition us to expect quick payoffs and treat brief boredom as a problem to fix. Tolerating just a few calm minutes of low stimulation helps deeper effort start clicking again.",
+    "challenge": "In under two minutes, notice one moment of mild boredom today and resist switching tabs for just sixty seconds before deciding what to do next.",
+    "framework": "to verify"
+  },
+  {
+    "id": "s2-09",
+    "stage": 2,
+    "skill": "Emotional eating",
+    "trap": "After a tense call or draining afternoon, you find yourself reaching for snacks straight away even though you ate an hour ago. Food briefly softens the edge, yet the tension returns right afterward.",
+    "insight": "Eating can double as fast soothing when stress, loneliness, or fatigue goes unnamed. Pausing to separate physical hunger from emotional tension gives you more choices without turning food into guilt.",
+    "challenge": "In under two minutes, the next time you reach for food outside a meal, ask calmly: 'Am I physically hungry right now, or am I tired, stressed, or bored?'",
+    "framework": "to verify"
+  },
+  {
+    "id": "s2-10",
+    "stage": 2,
+    "skill": "All-or-nothing thinking",
+    "trap": "You slip once on a routine you tried to keep, and a voice immediately concludes the whole week is ruined. By evening you abandon the habit completely rather than simply picking up tomorrow.",
+    "insight": "All-or-nothing thinking collapses messy real progress into a harsh pass-or-fail grade. One imperfect day rarely erases earlier consistency unless that binary judgment convinces you to quit completely.",
+    "challenge": "In under two minutes, take one recent 'I blew it' moment and rewrite it on a scale from 1 to 10 instead of yes or no. Name one thing that still counted.",
+    "framework": "Cognitive Behavioral Therapy (Aaron Beck)"
+  },
+  {
+    "id": "s2-11",
+    "stage": 2,
+    "skill": "Behavioral triggers",
+    "trap": "You handle a habit effortlessly all week, then walk into one familiar room or end one stressful meeting and fall straight back into the old pattern. It feels like willpower vanished out of nowhere.",
+    "insight": "Specific times, moods, people, or places act as behavioral triggers that quietly awaken older routines. Spotting the recurring trigger early helps you plan around the moment rather than blaming yourself afterward.",
+    "challenge": "In under two minutes, think of the last time an old habit slipped back in. Write down the time of day, place, and mood right before it happened.",
+    "framework": "to verify"
+  },
+  {
+    "id": "s2-12",
+    "stage": 2,
+    "skill": "Relapse prevention",
+    "trap": "When you finally break a streak or fall into an old loop, shame makes you hide the slip and pretend you never tried. That silence turns a small detour into a long break.",
+    "insight": "Lasting behavior change expects occasional slips and treats them as signals to inspect, not verdicts on character. Planning a calm recovery move in advance makes returning to your routine ordinary rather than dramatic.",
+    "challenge": "In under two minutes, write one gentle 'restart line' you can use after any future slip — for example, 'One detour does not erase what I learned; my next small step is ___.'",
+    "framework": "Marlatt and Gordon's relapse prevention model"
   }
 ]

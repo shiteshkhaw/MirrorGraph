@@ -11,9 +11,9 @@ MirrorGraph is a private, AI-assisted personal development web app for noticing 
 
 ## 2. Locked Tech Stack
 - **Framework:** Next.js (App Router) + TypeScript + Tailwind CSS v4
-- **UI & motion:** shadcn/ui (component base), Radix primitives, Framer Motion
+- **UI & motion:** shadcn/ui (component base), Radix primitives, `motion` (`motion/react`)
 - **Auth & database:** Supabase (magic-link auth, Postgres with Row Level Security)
-- **AI:** OpenRouter free-tier models (`openrouter/free`), called **only** from `/api/coach`
+- **AI:** Free.ai OpenAI-compatible API (`https://api.free.ai/v1`, `FREE_AI_API_KEY` required; `FREE_AI_MODEL` optional, defaults to `auto`), called **only** from `/api/coach`
 - **Hosting:** Vercel Hobby
 - **Validation & testing:** `zod` (all external & AI payloads), Vitest (unit tests), Playwright (1 E2E flow)
 
@@ -130,8 +130,8 @@ Each lesson object requires:
 
 ## 5. Non-Negotiable Rules (Security, Safety, Privacy)
 - **User-initiated AI only:** Never call `/api/coach` on page load or route transition. AI runs only on explicit button click.
-- **Server-only secrets:** `OPENROUTER_API_KEY` and the Supabase service role key must never appear in client code or any `NEXT_PUBLIC_` variable.
-- **PII redaction before AI calls:** Strip names, emails, phone numbers, and addresses from user text before calling OpenRouter. Cover redaction with Vitest unit tests.
+- **Server-only secrets:** `FREE_AI_API_KEY` (only required AI variable; `FREE_AI_MODEL` optional) and the Supabase service role key must never appear in client code or any `NEXT_PUBLIC_` variable.
+- **PII redaction before AI calls:** Strip names, emails, phone numbers, and addresses from user text before calling Free.ai. Cover redaction with Vitest unit tests.
 - **Strict AI output validation:** Validate every model response with `zod` against:
   ```ts
   { blindSpot: string, reframes: [string, string, string], nextRep: string }

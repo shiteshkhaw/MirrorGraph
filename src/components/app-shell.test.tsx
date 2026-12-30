@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { AppShell } from "@/components/app-shell";
 import { LAST_LESSON_STORAGE_KEY } from "@/lib/navigation";
 
-let mockedPathname = "/";
+let mockedPathname = "/today";
 
 vi.mock("next/navigation", () => ({
   usePathname: () => mockedPathname,
@@ -11,11 +11,11 @@ vi.mock("next/navigation", () => ({
 
 describe("AppShell", () => {
   beforeEach(() => {
-    mockedPathname = "/";
+    mockedPathname = "/today";
     window.localStorage.clear();
   });
 
-  it("renders the 5 screens in AGENTS.md order on desktop and mobile with 44px targets", () => {
+  it("renders the 5 screens in AGENTS.md order on desktop and mobile with 44px+ targets", () => {
     render(
       <AppShell>
         <div>Page body</div>
@@ -38,12 +38,18 @@ describe("AppShell", () => {
         "Log",
         "Circle",
       ]);
-      for (const link of links) {
-        expect(link).toHaveClass("min-h-11");
-      }
+      expect(links[0]).toHaveAttribute("href", "/today");
       expect(
         within(nav).queryByRole("link", { name: /Mirror Coach/i })
       ).not.toBeInTheDocument();
+    }
+
+    for (const link of within(desktopNav).getAllByRole("link")) {
+      expect(link).toHaveClass("min-h-11");
+    }
+
+    for (const link of within(mobileNav).getAllByRole("link")) {
+      expect(link).toHaveClass("min-h-14", "whitespace-nowrap");
     }
 
     expect(screen.getByText("Page body")).toBeInTheDocument();
