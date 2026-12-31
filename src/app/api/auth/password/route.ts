@@ -5,6 +5,7 @@ import { trySendAuthEmailViaResend } from "@/lib/email/auth-emails";
 import { checkRateLimit, getClientIpFromRequest } from "@/lib/rate-limit";
 import { getSafeRedirectPath } from "@/lib/safe-redirect";
 import { createClient } from "@/lib/supabase/server";
+import { checkLockout, recordFailure, resetLockout } from "@/lib/security/lockout";
 import { verifyTurnstileToken } from "@/lib/turnstile";
 
 const PasswordAuthSchema = z.object({
@@ -97,12 +98,27 @@ export async function POST(request: Request) {
     const supabase = await createClient();
 
     if (parsed.data.mode === "signin") {
+      const lockoutId = `pwd:fail:${email}`;
+      const lockoutStatus = checkLockout(lockoutId);
+      if (lockoutStatus.locked) {
+        return NextResponse.json(
+          {
+            ok: false,
+            error: RATE_LIMIT_MESSAGE,
+            retryAfterSeconds: lockoutStatus.retryAfterSeconds,
+          },
+          { status: 429, headers: { "Cache-Control": "no-store" } }
+        );
+      }
+
       const { error } = await supabase.auth.signInWithPassword({
         email,
         password: parsed.data.password,
       });
 
       if (error) {
+        recordFailure(lockoutId);
+        recordFailure(`pwd:fail:${clientIp}`);
         if (error.status === 429) {
           return NextResponse.json(
             { ok: false, error: RATE_LIMIT_MESSAGE },
@@ -114,6 +130,9 @@ export async function POST(request: Request) {
           { status: 401, headers: { "Cache-Control": "no-store" } }
         );
       }
+
+      resetLockout(lockoutId);
+      resetLockout(`pwd:fail:${clientIp}`);
 
       return NextResponse.json(
         { ok: true, redirectTo: safeNext },
