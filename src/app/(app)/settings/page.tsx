@@ -1,4 +1,5 @@
 import Link from "next/link";
+import * as React from "react";
 import { Suspense } from "react";
 import { io } from "next/cache";
 import { redirect } from "next/navigation";
@@ -13,6 +14,7 @@ import {
   CardDescription,
   CardHeader,
 } from "@/components/ui/card";
+
 import { createClient } from "@/lib/supabase/server";
 
 const NAV_ITEMS = [
@@ -113,12 +115,12 @@ function NavLink({
   );
 }
 
-export default async function SettingsPage({
-  searchParams,
+function SettingsPageContent({
+  tabPromise,
 }: {
-  searchParams: Promise<{ tab?: string }>;
+  tabPromise: Promise<{ tab?: string }>;
 }) {
-  const { tab } = await searchParams;
+  const { tab } = React.use(tabPromise);
   const activeTab =
     tab === "profile" || tab === "support" ? tab : "account";
 
@@ -191,5 +193,17 @@ export default async function SettingsPage({
         </div>
       </div>
     </main>
+  );
+}
+
+export default function SettingsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ tab?: string }>;
+}) {
+  return (
+    <Suspense fallback={<SettingsAccountFallback />}>
+      <SettingsPageContent tabPromise={searchParams} />
+    </Suspense>
   );
 }

@@ -372,7 +372,7 @@ function AppShellNav({ children }: { children: React.ReactNode }) {
   );
 }
 
-function AppShellFallback({ children }: { children: React.ReactNode }) {
+function AppShellFallback() {
   return (
     <div className="flex min-h-screen w-full flex-col bg-bg text-text md:flex-row">
       <aside
@@ -399,16 +399,14 @@ function AppShellFallback({ children }: { children: React.ReactNode }) {
           })}
         </nav>
       </aside>
-      <div className="flex min-w-0 flex-1 flex-col pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-12">
-        {children}
-      </div>
+      <div className="flex min-w-0 flex-1 flex-col pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-12" />
     </div>
   );
 }
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   return (
-    <React.Suspense fallback={<AppShellFallback>{children}</AppShellFallback>}>
+    <React.Suspense fallback={<AppShellFallback />}>
       <AppShellNav>{children}</AppShellNav>
     </React.Suspense>
   );
